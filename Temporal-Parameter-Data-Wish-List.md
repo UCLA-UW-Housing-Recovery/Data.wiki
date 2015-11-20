@@ -1,2 +1,2 @@
-Add required and desired decision variables to the list:
+Add required and desired temporal variables to the list:
 * 
