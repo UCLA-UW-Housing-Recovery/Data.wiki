@@ -1,4 +1,4 @@
-A key step in the PDP model is computing the discrete probability distribution of the decision outcomes conditioned on the damage state of the building immediately following the event. 
+A key step in the project is computing the discrete probability distribution of the decision outcomes conditioned on the damage state of the building immediately following the event. 
 
 ### Decision outcomes
 * Remain in home and repair (if safe to occupy)
